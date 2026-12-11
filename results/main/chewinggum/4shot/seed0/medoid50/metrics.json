@@ -1,0 +1,23 @@
+{
+  "image_auroc": 0.9872,
+  "test_fpr_at_calibrated_threshold": 0.28,
+  "test_fnr_at_calibrated_threshold": 0.01,
+  "pixel_auroc": 0.995788751309027,
+  "category": "chewinggum",
+  "shot": 4,
+  "seed": 0,
+  "method": "medoid50",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 150,
+  "threshold": 0.17210821881890298,
+  "calibration_count": 20,
+  "bank_vector_bytes": 29884416,
+  "bank_vectors": 19456,
+  "full_bank_vectors": 38912,
+  "build_seconds_cached": 0.7753429589793086,
+  "official_function_executed": false,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": null
+}

@@ -1,0 +1,23 @@
+{
+  "image_auroc": 0.9292,
+  "test_fpr_at_calibrated_threshold": 0.36,
+  "test_fnr_at_calibrated_threshold": 0.07,
+  "pixel_auroc": 0.9817229898012293,
+  "category": "candle",
+  "shot": 4,
+  "seed": 2,
+  "method": "random25",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 200,
+  "threshold": 0.183072057095441,
+  "calibration_count": 20,
+  "bank_vector_bytes": 14155776,
+  "bank_vectors": 9216,
+  "full_bank_vectors": 35840,
+  "build_seconds_cached": 3.2031672910088673,
+  "official_function_executed": false,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": null
+}

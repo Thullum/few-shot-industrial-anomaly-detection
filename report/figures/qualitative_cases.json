@@ -1,0 +1,172 @@
+[
+  {
+    "category": "candle",
+    "file": "candle/test/bad/054.JPG",
+    "shot": 4,
+    "seed": 0,
+    "label": "defective",
+    "defect_area_percent": 0.004134127085733795,
+    "methods": {
+      "template": {
+        "score": 0.47818928956985474,
+        "threshold": 0.698917743563652,
+        "decision": "OK",
+        "outcome": "false negative"
+      },
+      "official": {
+        "score": 0.13645814765583386,
+        "threshold": 0.1765588633038781,
+        "decision": "OK",
+        "outcome": "false negative"
+      },
+      "medoid25": {
+        "score": 0.24744391983205621,
+        "threshold": 0.28478751588951456,
+        "decision": "OK",
+        "outcome": "false negative"
+      },
+      "coreset25": {
+        "score": 0.15059292858297174,
+        "threshold": 0.18292715414003893,
+        "decision": "OK",
+        "outcome": "false negative"
+      }
+    }
+  },
+  {
+    "category": "capsules",
+    "file": "capsules/test/bad/004.JPG",
+    "shot": 4,
+    "seed": 0,
+    "label": "defective",
+    "defect_area_percent": 0.07913333333333333,
+    "methods": {
+      "template": {
+        "score": 0.5406432747840881,
+        "threshold": 0.5481981933116913,
+        "decision": "OK",
+        "outcome": "false negative"
+      },
+      "official": {
+        "score": 0.17851248184839885,
+        "threshold": 0.15310453097025556,
+        "decision": "NG",
+        "outcome": "correct image decision"
+      },
+      "medoid25": {
+        "score": 0.22630993525187174,
+        "threshold": 0.21041802783807123,
+        "decision": "NG",
+        "outcome": "correct image decision"
+      },
+      "coreset25": {
+        "score": 0.18348284562428793,
+        "threshold": 0.1603892246882121,
+        "decision": "NG",
+        "outcome": "correct image decision"
+      }
+    }
+  },
+  {
+    "category": "chewinggum",
+    "file": "chewinggum/test/good/384.JPG",
+    "shot": 4,
+    "seed": 0,
+    "label": "normal",
+    "defect_area_percent": 0.0,
+    "methods": {
+      "template": {
+        "score": 0.8380710482597351,
+        "threshold": 0.8316639840602875,
+        "decision": "NG",
+        "outcome": "false positive"
+      },
+      "official": {
+        "score": 0.1385683317979177,
+        "threshold": 0.1656678080558777,
+        "decision": "OK",
+        "outcome": "correct image decision"
+      },
+      "medoid25": {
+        "score": 0.17436590294043222,
+        "threshold": 0.22193921531240146,
+        "decision": "OK",
+        "outcome": "correct image decision"
+      },
+      "coreset25": {
+        "score": 0.1514812707901001,
+        "threshold": 0.17230074604352316,
+        "decision": "OK",
+        "outcome": "correct image decision"
+      }
+    }
+  },
+  {
+    "category": "fryum",
+    "file": "fryum/test/bad/097.JPG",
+    "shot": 4,
+    "seed": 0,
+    "label": "defective",
+    "defect_area_percent": 0.031599999999999996,
+    "methods": {
+      "template": {
+        "score": 0.6192298531532288,
+        "threshold": 0.651040005683899,
+        "decision": "OK",
+        "outcome": "false negative"
+      },
+      "official": {
+        "score": 0.1356394370396932,
+        "threshold": 0.12747650921344758,
+        "decision": "NG",
+        "outcome": "correct image decision"
+      },
+      "medoid25": {
+        "score": 0.18624711831410726,
+        "threshold": 0.19228433668613434,
+        "decision": "OK",
+        "outcome": "false negative"
+      },
+      "coreset25": {
+        "score": 0.13908591270446777,
+        "threshold": 0.13229168732961022,
+        "decision": "NG",
+        "outcome": "correct image decision"
+      }
+    }
+  },
+  {
+    "category": "pipe_fryum",
+    "file": "pipe_fryum/test/good/344.JPG",
+    "shot": 4,
+    "seed": 0,
+    "label": "normal",
+    "defect_area_percent": 0.0,
+    "methods": {
+      "template": {
+        "score": 0.5193599462509155,
+        "threshold": 0.5830518990755081,
+        "decision": "OK",
+        "outcome": "correct image decision"
+      },
+      "official": {
+        "score": 0.19908566908402878,
+        "threshold": 0.20608322349461647,
+        "decision": "OK",
+        "outcome": "correct image decision"
+      },
+      "medoid25": {
+        "score": 0.2798675677993081,
+        "threshold": 0.31400062225081704,
+        "decision": "OK",
+        "outcome": "correct image decision"
+      },
+      "coreset25": {
+        "score": 0.21701983430168845,
+        "threshold": 0.21184253232045613,
+        "decision": "NG",
+        "outcome": "false positive"
+      }
+    }
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "image_auroc": 0.9708,
+  "test_fpr_at_calibrated_threshold": 0.18,
+  "test_fnr_at_calibrated_threshold": 0.06,
+  "pixel_auroc": 0.9608590521067608,
+  "category": "fryum",
+  "shot": 4,
+  "seed": 1,
+  "method": "random25",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 150,
+  "threshold": 0.15123028496901195,
+  "calibration_count": 20,
+  "bank_vector_bytes": 18874368,
+  "bank_vectors": 12288,
+  "full_bank_vectors": 49152,
+  "build_seconds_cached": 2.7292522500501946,
+  "official_function_executed": false,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": null
+}

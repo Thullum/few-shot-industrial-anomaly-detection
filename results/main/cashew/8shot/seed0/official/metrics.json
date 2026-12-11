@@ -1,0 +1,23 @@
+{
+  "image_auroc": 0.9498,
+  "test_fpr_at_calibrated_threshold": 0.02,
+  "test_fnr_at_calibrated_threshold": 0.37,
+  "pixel_auroc": 0.9932299429767486,
+  "category": "cashew",
+  "shot": 8,
+  "seed": 0,
+  "method": "official",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 150,
+  "threshold": 0.1707954841852188,
+  "calibration_count": 20,
+  "bank_vector_bytes": 106954752,
+  "bank_vectors": 69632,
+  "full_bank_vectors": 69632,
+  "build_seconds_cached": 1.050255834008567,
+  "official_function_executed": true,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": null
+}

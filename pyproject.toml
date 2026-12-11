@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "few-shot-visa-inspection"
+version = "0.1.0"
+description = "AIAA3201 VisA few-shot anomaly detection project"
+requires-python = ">=3.12,<3.14"
+
+[tool.setuptools.packages.find]
+include = ["industrial_ad*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

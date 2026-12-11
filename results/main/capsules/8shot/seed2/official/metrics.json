@@ -1,0 +1,23 @@
+{
+  "image_auroc": 0.979,
+  "test_fpr_at_calibrated_threshold": 0.1,
+  "test_fnr_at_calibrated_threshold": 0.1,
+  "pixel_auroc": 0.9559383287081613,
+  "category": "capsules",
+  "shot": 8,
+  "seed": 2,
+  "method": "official",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 160,
+  "threshold": 0.1364545766512553,
+  "calibration_count": 20,
+  "bank_vector_bytes": 150994944,
+  "bank_vectors": 98304,
+  "full_bank_vectors": 98304,
+  "build_seconds_cached": 8.478154749958776,
+  "official_function_executed": true,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": null
+}

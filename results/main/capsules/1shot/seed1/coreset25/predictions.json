@@ -1,0 +1,1282 @@
+[
+  {
+    "file": "capsules/test/good/011.JPG",
+    "label": 0,
+    "score": 0.1837308446566264,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__011.npy"
+  },
+  {
+    "file": "capsules/test/good/013.JPG",
+    "label": 0,
+    "score": 0.17800163030624389,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__013.npy"
+  },
+  {
+    "file": "capsules/test/good/016.JPG",
+    "label": 0,
+    "score": 0.1544195850690206,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__016.npy"
+  },
+  {
+    "file": "capsules/test/good/024.JPG",
+    "label": 0,
+    "score": 0.1628084699312846,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__024.npy"
+  },
+  {
+    "file": "capsules/test/good/026.JPG",
+    "label": 0,
+    "score": 0.16721903880437214,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__026.npy"
+  },
+  {
+    "file": "capsules/test/good/027.JPG",
+    "label": 0,
+    "score": 0.1678495486577352,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__027.npy"
+  },
+  {
+    "file": "capsules/test/good/046.JPG",
+    "label": 0,
+    "score": 0.16497793594996135,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__046.npy"
+  },
+  {
+    "file": "capsules/test/good/062.JPG",
+    "label": 0,
+    "score": 0.16886403560638427,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__062.npy"
+  },
+  {
+    "file": "capsules/test/good/100.JPG",
+    "label": 0,
+    "score": 0.16122923692067465,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__100.npy"
+  },
+  {
+    "file": "capsules/test/good/107.JPG",
+    "label": 0,
+    "score": 0.17093913952509562,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__107.npy"
+  },
+  {
+    "file": "capsules/test/good/152.JPG",
+    "label": 0,
+    "score": 0.17374130884806316,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__152.npy"
+  },
+  {
+    "file": "capsules/test/good/159.JPG",
+    "label": 0,
+    "score": 0.1712589422861735,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__159.npy"
+  },
+  {
+    "file": "capsules/test/good/168.JPG",
+    "label": 0,
+    "score": 0.17768276929855348,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__168.npy"
+  },
+  {
+    "file": "capsules/test/good/170.JPG",
+    "label": 0,
+    "score": 0.16359397967656453,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__170.npy"
+  },
+  {
+    "file": "capsules/test/good/172.JPG",
+    "label": 0,
+    "score": 0.15839797655741375,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__172.npy"
+  },
+  {
+    "file": "capsules/test/good/174.JPG",
+    "label": 0,
+    "score": 0.1778069853782654,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__174.npy"
+  },
+  {
+    "file": "capsules/test/good/178.JPG",
+    "label": 0,
+    "score": 0.16442046562830606,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__178.npy"
+  },
+  {
+    "file": "capsules/test/good/179.JPG",
+    "label": 0,
+    "score": 0.18132731517155964,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__179.npy"
+  },
+  {
+    "file": "capsules/test/good/187.JPG",
+    "label": 0,
+    "score": 0.1616190989812215,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__187.npy"
+  },
+  {
+    "file": "capsules/test/good/196.JPG",
+    "label": 0,
+    "score": 0.1706123948097229,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__196.npy"
+  },
+  {
+    "file": "capsules/test/good/208.JPG",
+    "label": 0,
+    "score": 0.17286070982615154,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__208.npy"
+  },
+  {
+    "file": "capsules/test/good/214.JPG",
+    "label": 0,
+    "score": 0.1604049324989319,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__214.npy"
+  },
+  {
+    "file": "capsules/test/good/215.JPG",
+    "label": 0,
+    "score": 0.16667800744374592,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__215.npy"
+  },
+  {
+    "file": "capsules/test/good/237.JPG",
+    "label": 0,
+    "score": 0.19613484938939413,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__237.npy"
+  },
+  {
+    "file": "capsules/test/good/240.JPG",
+    "label": 0,
+    "score": 0.16322330633799234,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__240.npy"
+  },
+  {
+    "file": "capsules/test/good/261.JPG",
+    "label": 0,
+    "score": 0.1754225452740987,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__261.npy"
+  },
+  {
+    "file": "capsules/test/good/286.JPG",
+    "label": 0,
+    "score": 0.17392287254333497,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__286.npy"
+  },
+  {
+    "file": "capsules/test/good/288.JPG",
+    "label": 0,
+    "score": 0.16263602972030639,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__288.npy"
+  },
+  {
+    "file": "capsules/test/good/294.JPG",
+    "label": 0,
+    "score": 0.18611374298731487,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__294.npy"
+  },
+  {
+    "file": "capsules/test/good/297.JPG",
+    "label": 0,
+    "score": 0.1773807128270467,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__297.npy"
+  },
+  {
+    "file": "capsules/test/good/303.JPG",
+    "label": 0,
+    "score": 0.1965248982111613,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__303.npy"
+  },
+  {
+    "file": "capsules/test/good/306.JPG",
+    "label": 0,
+    "score": 0.17054535945256552,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__306.npy"
+  },
+  {
+    "file": "capsules/test/good/320.JPG",
+    "label": 0,
+    "score": 0.16586015621821085,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__320.npy"
+  },
+  {
+    "file": "capsules/test/good/324.JPG",
+    "label": 0,
+    "score": 0.1650032639503479,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__324.npy"
+  },
+  {
+    "file": "capsules/test/good/333.JPG",
+    "label": 0,
+    "score": 0.19367935260136923,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__333.npy"
+  },
+  {
+    "file": "capsules/test/good/363.JPG",
+    "label": 0,
+    "score": 0.19793123801549276,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__363.npy"
+  },
+  {
+    "file": "capsules/test/good/377.JPG",
+    "label": 0,
+    "score": 0.16273985306421915,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__377.npy"
+  },
+  {
+    "file": "capsules/test/good/394.JPG",
+    "label": 0,
+    "score": 0.17623049020767212,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__394.npy"
+  },
+  {
+    "file": "capsules/test/good/400.JPG",
+    "label": 0,
+    "score": 0.1769593397776286,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__400.npy"
+  },
+  {
+    "file": "capsules/test/good/402.JPG",
+    "label": 0,
+    "score": 0.16710444688796997,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__402.npy"
+  },
+  {
+    "file": "capsules/test/good/417.JPG",
+    "label": 0,
+    "score": 0.17342337767283122,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__417.npy"
+  },
+  {
+    "file": "capsules/test/good/423.JPG",
+    "label": 0,
+    "score": 0.2069891889890035,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__423.npy"
+  },
+  {
+    "file": "capsules/test/good/427.JPG",
+    "label": 0,
+    "score": 0.19724260171254476,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__427.npy"
+  },
+  {
+    "file": "capsules/test/good/457.JPG",
+    "label": 0,
+    "score": 0.17808612585067748,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__457.npy"
+  },
+  {
+    "file": "capsules/test/good/469.JPG",
+    "label": 0,
+    "score": 0.1690809686978658,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__469.npy"
+  },
+  {
+    "file": "capsules/test/good/479.JPG",
+    "label": 0,
+    "score": 0.17334136565526326,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__479.npy"
+  },
+  {
+    "file": "capsules/test/good/483.JPG",
+    "label": 0,
+    "score": 0.1490914503733317,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__483.npy"
+  },
+  {
+    "file": "capsules/test/good/484.JPG",
+    "label": 0,
+    "score": 0.17971670627593994,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__484.npy"
+  },
+  {
+    "file": "capsules/test/good/488.JPG",
+    "label": 0,
+    "score": 0.16951801776885986,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__488.npy"
+  },
+  {
+    "file": "capsules/test/good/490.JPG",
+    "label": 0,
+    "score": 0.1666590174039205,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__490.npy"
+  },
+  {
+    "file": "capsules/test/good/514.JPG",
+    "label": 0,
+    "score": 0.19580735762914023,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__514.npy"
+  },
+  {
+    "file": "capsules/test/good/518.JPG",
+    "label": 0,
+    "score": 0.21180383761723837,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__518.npy"
+  },
+  {
+    "file": "capsules/test/good/520.JPG",
+    "label": 0,
+    "score": 0.15707518657048544,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__520.npy"
+  },
+  {
+    "file": "capsules/test/good/525.JPG",
+    "label": 0,
+    "score": 0.17051272392272948,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__525.npy"
+  },
+  {
+    "file": "capsules/test/good/545.JPG",
+    "label": 0,
+    "score": 0.1744170626004537,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__545.npy"
+  },
+  {
+    "file": "capsules/test/good/552.JPG",
+    "label": 0,
+    "score": 0.16752862532933552,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__552.npy"
+  },
+  {
+    "file": "capsules/test/good/569.JPG",
+    "label": 0,
+    "score": 0.18180767695109049,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__569.npy"
+  },
+  {
+    "file": "capsules/test/good/576.JPG",
+    "label": 0,
+    "score": 0.16950249671936035,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__576.npy"
+  },
+  {
+    "file": "capsules/test/good/580.JPG",
+    "label": 0,
+    "score": 0.18044826587041218,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__580.npy"
+  },
+  {
+    "file": "capsules/test/good/594.JPG",
+    "label": 0,
+    "score": 0.19469329913457234,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/good__594.npy"
+  },
+  {
+    "file": "capsules/test/bad/000.JPG",
+    "label": 1,
+    "score": 0.22443914810816448,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__000.npy"
+  },
+  {
+    "file": "capsules/test/bad/001.JPG",
+    "label": 1,
+    "score": 0.22155585289001464,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__001.npy"
+  },
+  {
+    "file": "capsules/test/bad/002.JPG",
+    "label": 1,
+    "score": 0.23702531258265178,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__002.npy"
+  },
+  {
+    "file": "capsules/test/bad/003.JPG",
+    "label": 1,
+    "score": 0.19509092171986897,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__003.npy"
+  },
+  {
+    "file": "capsules/test/bad/004.JPG",
+    "label": 1,
+    "score": 0.21967069705327352,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__004.npy"
+  },
+  {
+    "file": "capsules/test/bad/005.JPG",
+    "label": 1,
+    "score": 0.22714438835779827,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__005.npy"
+  },
+  {
+    "file": "capsules/test/bad/006.JPG",
+    "label": 1,
+    "score": 0.20898743073145548,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__006.npy"
+  },
+  {
+    "file": "capsules/test/bad/007.JPG",
+    "label": 1,
+    "score": 0.2764156421025594,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__007.npy"
+  },
+  {
+    "file": "capsules/test/bad/008.JPG",
+    "label": 1,
+    "score": 0.21155442396799723,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__008.npy"
+  },
+  {
+    "file": "capsules/test/bad/009.JPG",
+    "label": 1,
+    "score": 0.22971203724543254,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__009.npy"
+  },
+  {
+    "file": "capsules/test/bad/010.JPG",
+    "label": 1,
+    "score": 0.2990578770637512,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__010.npy"
+  },
+  {
+    "file": "capsules/test/bad/011.JPG",
+    "label": 1,
+    "score": 0.30405664443969727,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__011.npy"
+  },
+  {
+    "file": "capsules/test/bad/012.JPG",
+    "label": 1,
+    "score": 0.21825578212738037,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__012.npy"
+  },
+  {
+    "file": "capsules/test/bad/013.JPG",
+    "label": 1,
+    "score": 0.27450761397679646,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__013.npy"
+  },
+  {
+    "file": "capsules/test/bad/014.JPG",
+    "label": 1,
+    "score": 0.22753095626831055,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__014.npy"
+  },
+  {
+    "file": "capsules/test/bad/015.JPG",
+    "label": 1,
+    "score": 0.22117838859558106,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__015.npy"
+  },
+  {
+    "file": "capsules/test/bad/016.JPG",
+    "label": 1,
+    "score": 0.22699731985727947,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__016.npy"
+  },
+  {
+    "file": "capsules/test/bad/017.JPG",
+    "label": 1,
+    "score": 0.22238179047902426,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__017.npy"
+  },
+  {
+    "file": "capsules/test/bad/018.JPG",
+    "label": 1,
+    "score": 0.30345362027486167,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__018.npy"
+  },
+  {
+    "file": "capsules/test/bad/019.JPG",
+    "label": 1,
+    "score": 0.32523582379023236,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__019.npy"
+  },
+  {
+    "file": "capsules/test/bad/020.JPG",
+    "label": 1,
+    "score": 0.2308023492495219,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__020.npy"
+  },
+  {
+    "file": "capsules/test/bad/021.JPG",
+    "label": 1,
+    "score": 0.23686516284942627,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__021.npy"
+  },
+  {
+    "file": "capsules/test/bad/022.JPG",
+    "label": 1,
+    "score": 0.23482916752497354,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__022.npy"
+  },
+  {
+    "file": "capsules/test/bad/023.JPG",
+    "label": 1,
+    "score": 0.21509263515472413,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__023.npy"
+  },
+  {
+    "file": "capsules/test/bad/024.JPG",
+    "label": 1,
+    "score": 0.30121010541915894,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__024.npy"
+  },
+  {
+    "file": "capsules/test/bad/025.JPG",
+    "label": 1,
+    "score": 0.2534686803817749,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__025.npy"
+  },
+  {
+    "file": "capsules/test/bad/026.JPG",
+    "label": 1,
+    "score": 0.2766066511472066,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__026.npy"
+  },
+  {
+    "file": "capsules/test/bad/027.JPG",
+    "label": 1,
+    "score": 0.22383511066436768,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__027.npy"
+  },
+  {
+    "file": "capsules/test/bad/028.JPG",
+    "label": 1,
+    "score": 0.23123695055643717,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__028.npy"
+  },
+  {
+    "file": "capsules/test/bad/029.JPG",
+    "label": 1,
+    "score": 0.2026190718015035,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__029.npy"
+  },
+  {
+    "file": "capsules/test/bad/030.JPG",
+    "label": 1,
+    "score": 0.2222123106320699,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__030.npy"
+  },
+  {
+    "file": "capsules/test/bad/031.JPG",
+    "label": 1,
+    "score": 0.23199257850646973,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__031.npy"
+  },
+  {
+    "file": "capsules/test/bad/032.JPG",
+    "label": 1,
+    "score": 0.2791385531425476,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__032.npy"
+  },
+  {
+    "file": "capsules/test/bad/033.JPG",
+    "label": 1,
+    "score": 0.2090670108795166,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__033.npy"
+  },
+  {
+    "file": "capsules/test/bad/034.JPG",
+    "label": 1,
+    "score": 0.1763105273246765,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__034.npy"
+  },
+  {
+    "file": "capsules/test/bad/035.JPG",
+    "label": 1,
+    "score": 0.22170512278874716,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__035.npy"
+  },
+  {
+    "file": "capsules/test/bad/036.JPG",
+    "label": 1,
+    "score": 0.1900301973025004,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__036.npy"
+  },
+  {
+    "file": "capsules/test/bad/037.JPG",
+    "label": 1,
+    "score": 0.2344380299250285,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__037.npy"
+  },
+  {
+    "file": "capsules/test/bad/038.JPG",
+    "label": 1,
+    "score": 0.20138365825017293,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__038.npy"
+  },
+  {
+    "file": "capsules/test/bad/039.JPG",
+    "label": 1,
+    "score": 0.20891909996668498,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__039.npy"
+  },
+  {
+    "file": "capsules/test/bad/040.JPG",
+    "label": 1,
+    "score": 0.17949294249216716,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__040.npy"
+  },
+  {
+    "file": "capsules/test/bad/041.JPG",
+    "label": 1,
+    "score": 0.20846975247065228,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__041.npy"
+  },
+  {
+    "file": "capsules/test/bad/042.JPG",
+    "label": 1,
+    "score": 0.18825942277908325,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__042.npy"
+  },
+  {
+    "file": "capsules/test/bad/043.JPG",
+    "label": 1,
+    "score": 0.22813082138697308,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__043.npy"
+  },
+  {
+    "file": "capsules/test/bad/044.JPG",
+    "label": 1,
+    "score": 0.3061938444773356,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__044.npy"
+  },
+  {
+    "file": "capsules/test/bad/045.JPG",
+    "label": 1,
+    "score": 0.3504907766977946,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__045.npy"
+  },
+  {
+    "file": "capsules/test/bad/046.JPG",
+    "label": 1,
+    "score": 0.426295804977417,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__046.npy"
+  },
+  {
+    "file": "capsules/test/bad/047.JPG",
+    "label": 1,
+    "score": 0.4817489822705587,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__047.npy"
+  },
+  {
+    "file": "capsules/test/bad/048.JPG",
+    "label": 1,
+    "score": 0.4935698946317037,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__048.npy"
+  },
+  {
+    "file": "capsules/test/bad/049.JPG",
+    "label": 1,
+    "score": 0.38353375196456907,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__049.npy"
+  },
+  {
+    "file": "capsules/test/bad/050.JPG",
+    "label": 1,
+    "score": 0.4385104457537333,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__050.npy"
+  },
+  {
+    "file": "capsules/test/bad/051.JPG",
+    "label": 1,
+    "score": 0.31876755555470787,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__051.npy"
+  },
+  {
+    "file": "capsules/test/bad/052.JPG",
+    "label": 1,
+    "score": 0.35601565837860105,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__052.npy"
+  },
+  {
+    "file": "capsules/test/bad/053.JPG",
+    "label": 1,
+    "score": 0.3413050452868144,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__053.npy"
+  },
+  {
+    "file": "capsules/test/bad/054.JPG",
+    "label": 1,
+    "score": 0.4113398790359497,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__054.npy"
+  },
+  {
+    "file": "capsules/test/bad/055.JPG",
+    "label": 1,
+    "score": 0.4162428657213847,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__055.npy"
+  },
+  {
+    "file": "capsules/test/bad/056.JPG",
+    "label": 1,
+    "score": 0.22067439556121826,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__056.npy"
+  },
+  {
+    "file": "capsules/test/bad/057.JPG",
+    "label": 1,
+    "score": 0.35570847590764365,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__057.npy"
+  },
+  {
+    "file": "capsules/test/bad/058.JPG",
+    "label": 1,
+    "score": 0.3720527450243632,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__058.npy"
+  },
+  {
+    "file": "capsules/test/bad/059.JPG",
+    "label": 1,
+    "score": 0.41532484292984007,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__059.npy"
+  },
+  {
+    "file": "capsules/test/bad/060.JPG",
+    "label": 1,
+    "score": 0.3043783664703369,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__060.npy"
+  },
+  {
+    "file": "capsules/test/bad/061.JPG",
+    "label": 1,
+    "score": 0.31019686460494994,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__061.npy"
+  },
+  {
+    "file": "capsules/test/bad/062.JPG",
+    "label": 1,
+    "score": 0.27048457066218057,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__062.npy"
+  },
+  {
+    "file": "capsules/test/bad/063.JPG",
+    "label": 1,
+    "score": 0.5492953419685364,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__063.npy"
+  },
+  {
+    "file": "capsules/test/bad/064.JPG",
+    "label": 1,
+    "score": 0.5210951526959737,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__064.npy"
+  },
+  {
+    "file": "capsules/test/bad/065.JPG",
+    "label": 1,
+    "score": 0.1975304365158081,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__065.npy"
+  },
+  {
+    "file": "capsules/test/bad/066.JPG",
+    "label": 1,
+    "score": 0.1925639510154724,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__066.npy"
+  },
+  {
+    "file": "capsules/test/bad/067.JPG",
+    "label": 1,
+    "score": 0.2774177352587382,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__067.npy"
+  },
+  {
+    "file": "capsules/test/bad/068.JPG",
+    "label": 1,
+    "score": 0.23685155709584554,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__068.npy"
+  },
+  {
+    "file": "capsules/test/bad/069.JPG",
+    "label": 1,
+    "score": 0.3566458900769552,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__069.npy"
+  },
+  {
+    "file": "capsules/test/bad/070.JPG",
+    "label": 1,
+    "score": 0.3133102297782898,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__070.npy"
+  },
+  {
+    "file": "capsules/test/bad/071.JPG",
+    "label": 1,
+    "score": 0.22398078044255573,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__071.npy"
+  },
+  {
+    "file": "capsules/test/bad/072.JPG",
+    "label": 1,
+    "score": 0.2895052750905355,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__072.npy"
+  },
+  {
+    "file": "capsules/test/bad/073.JPG",
+    "label": 1,
+    "score": 0.538539175192515,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__073.npy"
+  },
+  {
+    "file": "capsules/test/bad/074.JPG",
+    "label": 1,
+    "score": 0.2938534379005432,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__074.npy"
+  },
+  {
+    "file": "capsules/test/bad/075.JPG",
+    "label": 1,
+    "score": 0.2832734068234762,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__075.npy"
+  },
+  {
+    "file": "capsules/test/bad/076.JPG",
+    "label": 1,
+    "score": 0.22057642936706542,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__076.npy"
+  },
+  {
+    "file": "capsules/test/bad/077.JPG",
+    "label": 1,
+    "score": 0.2509552796681722,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__077.npy"
+  },
+  {
+    "file": "capsules/test/bad/078.JPG",
+    "label": 1,
+    "score": 0.2395388166109721,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__078.npy"
+  },
+  {
+    "file": "capsules/test/bad/079.JPG",
+    "label": 1,
+    "score": 0.3065347711245219,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__079.npy"
+  },
+  {
+    "file": "capsules/test/bad/080.JPG",
+    "label": 1,
+    "score": 0.42368719975153607,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__080.npy"
+  },
+  {
+    "file": "capsules/test/bad/081.JPG",
+    "label": 1,
+    "score": 0.2813672145207723,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__081.npy"
+  },
+  {
+    "file": "capsules/test/bad/082.JPG",
+    "label": 1,
+    "score": 0.30591500997543336,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__082.npy"
+  },
+  {
+    "file": "capsules/test/bad/083.JPG",
+    "label": 1,
+    "score": 0.4296441276868184,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__083.npy"
+  },
+  {
+    "file": "capsules/test/bad/084.JPG",
+    "label": 1,
+    "score": 0.3802140792210897,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__084.npy"
+  },
+  {
+    "file": "capsules/test/bad/085.JPG",
+    "label": 1,
+    "score": 0.2672642707824707,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__085.npy"
+  },
+  {
+    "file": "capsules/test/bad/086.JPG",
+    "label": 1,
+    "score": 0.19356409311294556,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__086.npy"
+  },
+  {
+    "file": "capsules/test/bad/087.JPG",
+    "label": 1,
+    "score": 0.19471460183461506,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__087.npy"
+  },
+  {
+    "file": "capsules/test/bad/088.JPG",
+    "label": 1,
+    "score": 0.17716728448867797,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__088.npy"
+  },
+  {
+    "file": "capsules/test/bad/089.JPG",
+    "label": 1,
+    "score": 0.2533212939898173,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__089.npy"
+  },
+  {
+    "file": "capsules/test/bad/090.JPG",
+    "label": 1,
+    "score": 0.23153257767359417,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__090.npy"
+  },
+  {
+    "file": "capsules/test/bad/091.JPG",
+    "label": 1,
+    "score": 0.18550479809443157,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__091.npy"
+  },
+  {
+    "file": "capsules/test/bad/092.JPG",
+    "label": 1,
+    "score": 0.21894687414169312,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__092.npy"
+  },
+  {
+    "file": "capsules/test/bad/093.JPG",
+    "label": 1,
+    "score": 0.19650481144587198,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__093.npy"
+  },
+  {
+    "file": "capsules/test/bad/094.JPG",
+    "label": 1,
+    "score": 0.20459078550338744,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__094.npy"
+  },
+  {
+    "file": "capsules/test/bad/095.JPG",
+    "label": 1,
+    "score": 0.22347273429234824,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__095.npy"
+  },
+  {
+    "file": "capsules/test/bad/096.JPG",
+    "label": 1,
+    "score": 0.24279472827911378,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__096.npy"
+  },
+  {
+    "file": "capsules/test/bad/097.JPG",
+    "label": 1,
+    "score": 0.2134757161140442,
+    "threshold": 0.2185487045844396,
+    "decision": "OK",
+    "map": "maps/bad__097.npy"
+  },
+  {
+    "file": "capsules/test/bad/098.JPG",
+    "label": 1,
+    "score": 0.2377308209737142,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__098.npy"
+  },
+  {
+    "file": "capsules/test/bad/099.JPG",
+    "label": 1,
+    "score": 0.22342638572057089,
+    "threshold": 0.2185487045844396,
+    "decision": "NG",
+    "map": "maps/bad__099.npy"
+  }
+]

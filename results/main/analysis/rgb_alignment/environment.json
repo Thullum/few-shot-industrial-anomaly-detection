@@ -1,0 +1,49 @@
+{
+  "python": "3.12.5",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "device": "cpu",
+  "torch": "2.6.0",
+  "cuda_name": null,
+  "packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.14.1",
+    "torchvision": "0.21.0",
+    "faiss-cpu": "1.10.0",
+    "scikit-learn": "1.6.1",
+    "opencv-python-headless": "4.11.0.86"
+  },
+  "features": {
+    "resolution": 448,
+    "weights": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "model": "dinov2_vits14",
+    "cache_version": 1
+  },
+  "arguments": {
+    "data_root": "data/VisA_pytorch/1cls",
+    "output": "results/main/analysis/rgb_alignment",
+    "device": "cpu",
+    "categories": [
+      "candle",
+      "capsules",
+      "cashew",
+      "chewinggum",
+      "fryum",
+      "pipe_fryum"
+    ],
+    "shots": [
+      4
+    ],
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "methods": [
+      "template_aligned"
+    ],
+    "benchmark_images": 0,
+    "cache_only": false,
+    "image_only": false,
+    "num_threads": 1
+  }
+}

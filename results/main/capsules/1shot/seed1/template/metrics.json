@@ -1,0 +1,37 @@
+{
+  "image_auroc": 0.5951666666666668,
+  "test_fpr_at_calibrated_threshold": 0.38333333333333336,
+  "test_fnr_at_calibrated_threshold": 0.48,
+  "pixel_auroc": 0.6955369086720391,
+  "category": "capsules",
+  "shot": 1,
+  "seed": 1,
+  "method": "template",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 160,
+  "threshold": 0.5679616868495941,
+  "calibration_count": 20,
+  "bank_vector_bytes": 28901376,
+  "bank_vectors": null,
+  "full_bank_vectors": null,
+  "build_seconds_cached": 0.2722631249926053,
+  "official_function_executed": false,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": null,
+  "method_version": "rgb-sigma1-open3-close3-v2",
+  "morphology": {
+    "kernel": [
+      3,
+      3
+    ],
+    "operations": [
+      "open",
+      "close"
+    ],
+    "iterations": 1,
+    "selection": "fixed to address the brief; no test-metric tuning"
+  },
+  "map_reuse": "Original float32 pre-morphology maps; first query checked bit-for-bit against fresh inference"
+}

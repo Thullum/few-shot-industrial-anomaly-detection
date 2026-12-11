@@ -1,0 +1,33 @@
+{
+  "image_auroc": 0.9592,
+  "test_fpr_at_calibrated_threshold": 0.08,
+  "test_fnr_at_calibrated_threshold": 0.13,
+  "pixel_auroc": 0.9595343380655883,
+  "category": "fryum",
+  "shot": 2,
+  "seed": 1,
+  "method": "medoid25",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 150,
+  "threshold": 0.22221519152323405,
+  "calibration_count": 20,
+  "bank_vector_bytes": 9437184,
+  "bank_vectors": 6144,
+  "full_bank_vectors": 24576,
+  "build_seconds_cached": 0.35416191699914634,
+  "official_function_executed": false,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": {
+    "mean_seconds": 0.150091083208099,
+    "std_seconds": 0.00777414927394162,
+    "images": 5,
+    "warmup": 3,
+    "includes": "disk RGB decode, resize, frozen features (DINO only), PCA mask, CPU FAISS, full map",
+    "feature_cache": false,
+    "peak_cuda_allocated_bytes": null,
+    "device": "mps",
+    "cpu_search_threads": 1
+  }
+}

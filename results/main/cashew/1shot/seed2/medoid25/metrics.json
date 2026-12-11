@@ -1,0 +1,33 @@
+{
+  "image_auroc": 0.9262,
+  "test_fpr_at_calibrated_threshold": 0.08,
+  "test_fnr_at_calibrated_threshold": 0.33,
+  "pixel_auroc": 0.9834555723182634,
+  "category": "cashew",
+  "shot": 1,
+  "seed": 2,
+  "method": "medoid25",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 150,
+  "threshold": 0.3214232793450355,
+  "calibration_count": 20,
+  "bank_vector_bytes": 3342336,
+  "bank_vectors": 2176,
+  "full_bank_vectors": 8704,
+  "build_seconds_cached": 0.1607658329885453,
+  "official_function_executed": false,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": {
+    "mean_seconds": 0.10901910859392956,
+    "std_seconds": 0.0018552617305305668,
+    "images": 5,
+    "warmup": 3,
+    "includes": "disk RGB decode, resize, frozen features (DINO only), PCA mask, CPU FAISS, full map",
+    "feature_cache": false,
+    "peak_cuda_allocated_bytes": null,
+    "device": "mps",
+    "cpu_search_threads": 1
+  }
+}

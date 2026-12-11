@@ -1,0 +1,58 @@
+[
+  {
+    "category": "pipe_fryum",
+    "shot": 4,
+    "seed": 0,
+    "method": "medoid25",
+    "full_vectors": 36864,
+    "retained_vectors": 9216,
+    "retention": 0.25,
+    "mean_distance": 0.030805567279458046,
+    "p95_distance": 0.07586408555507658,
+    "max_distance": 0.4532337784767151,
+    "vectors": 36864,
+    "analysis_seconds": 1.0774667909718119
+  },
+  {
+    "category": "pipe_fryum",
+    "shot": 4,
+    "seed": 0,
+    "method": "random25",
+    "full_vectors": 36864,
+    "retained_vectors": 9216,
+    "retention": 0.25,
+    "mean_distance": 0.03152371570467949,
+    "p95_distance": 0.07707928121089934,
+    "max_distance": 0.2510332465171814,
+    "vectors": 36864,
+    "analysis_seconds": 0.9437519579660147
+  },
+  {
+    "category": "pipe_fryum",
+    "shot": 4,
+    "seed": 0,
+    "method": "medoid50",
+    "full_vectors": 36864,
+    "retained_vectors": 18432,
+    "retention": 0.5,
+    "mean_distance": 0.01628427766263485,
+    "p95_distance": 0.05575673580169677,
+    "max_distance": 0.1844509243965149,
+    "vectors": 36864,
+    "analysis_seconds": 1.6631826250231825
+  },
+  {
+    "category": "pipe_fryum",
+    "shot": 4,
+    "seed": 0,
+    "method": "coreset25",
+    "full_vectors": 36864,
+    "retained_vectors": 9216,
+    "retention": 0.25,
+    "mean_distance": 0.029230527579784393,
+    "p95_distance": 0.062009194493293764,
+    "max_distance": 0.08403456211090088,
+    "vectors": 36864,
+    "analysis_seconds": 1.184648958966136
+  }
+]

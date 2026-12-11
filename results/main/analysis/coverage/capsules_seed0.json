@@ -1,0 +1,58 @@
+[
+  {
+    "category": "capsules",
+    "shot": 4,
+    "seed": 0,
+    "method": "medoid25",
+    "full_vectors": 49152,
+    "retained_vectors": 12288,
+    "retention": 0.25,
+    "mean_distance": 0.04539002478122711,
+    "p95_distance": 0.10735248327255249,
+    "max_distance": 0.3976001739501953,
+    "vectors": 49152,
+    "analysis_seconds": 1.533972833014559
+  },
+  {
+    "category": "capsules",
+    "shot": 4,
+    "seed": 0,
+    "method": "random25",
+    "full_vectors": 49152,
+    "retained_vectors": 12288,
+    "retention": 0.25,
+    "mean_distance": 0.04532903432846069,
+    "p95_distance": 0.10586273372173309,
+    "max_distance": 0.3172162175178528,
+    "vectors": 49152,
+    "analysis_seconds": 1.4209912500227802
+  },
+  {
+    "category": "capsules",
+    "shot": 4,
+    "seed": 0,
+    "method": "medoid50",
+    "full_vectors": 49152,
+    "retained_vectors": 24576,
+    "retention": 0.5,
+    "mean_distance": 0.024550655856728554,
+    "p95_distance": 0.08082375526428219,
+    "max_distance": 0.19460463523864746,
+    "vectors": 49152,
+    "analysis_seconds": 2.512302999966778
+  },
+  {
+    "category": "capsules",
+    "shot": 4,
+    "seed": 0,
+    "method": "coreset25",
+    "full_vectors": 49152,
+    "retained_vectors": 12288,
+    "retention": 0.25,
+    "mean_distance": 0.04361569881439209,
+    "p95_distance": 0.08645687103271484,
+    "max_distance": 0.11798262596130371,
+    "vectors": 49152,
+    "analysis_seconds": 1.9293420410249382
+  }
+]

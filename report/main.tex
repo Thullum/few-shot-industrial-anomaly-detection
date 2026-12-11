@@ -1,0 +1,498 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage{cvpr} % Camera-ready layout for the named course submission.
+\usepackage{amsmath,amssymb,graphicx,booktabs,multirow}
+\usepackage{needspace}
+\usepackage{xurl}
+\usepackage[pagebackref,breaklinks,colorlinks,citecolor=blue,urlcolor=blue]{hyperref}
+\urlstyle{same}
+\def\confName{AIAA 3201}
+\def\confYear{2027}
+\input{generated/metadata}
+\begin{document}
+\raggedbottom
+\title{Compressing Normal Patch Memories for Few-Shot Industrial Anomaly Detection}
+\author{Tom Juan-Wen Nahn \qquad Anna Agnes J. Raes\\
+The Hong Kong University of Science and Technology (Guangzhou)\\
+AIAA 3201 Introduction to Computer Vision}
+\maketitle
+\begin{abstract}
+When defect examples are scarce, inspection can start with photos of good
+products. On six VisA categories, we compare RGB template matching with
+official AnomalyDINO using one, two, four, or eight normal reference photos.
+We shrink AnomalyDINO's bank to one patch per $2\times2$ block and compare it
+with random and greedy selection at the same size and a half-size medoid bank.
+At four shots, block medoids save about 75\% of reference storage
+and cut mean inference time from 753 to 266 ms per image on an NVIDIA A30 node.
+\input{generated/abstract_result}
+The project repository is \RepositoryLink.
+
+\end{abstract}
+
+\section{Introduction}
+On a production line, photos of good products are easier to collect than
+examples of every defect. We use a few of those photos to decide whether a new
+image shows a defect and where it is. A good product can look different from
+its reference if it shifts or the lighting changes. A small scratch may change
+only a few pixels. We measure how well the system ranks whole images and how
+well it locates defects.
+
+\Needspace{3\baselineskip}
+We use RGB template differences to see how pose and appearance affect pixel
+comparisons. AnomalyDINO~\cite{anomalydino} matches frozen DINOv2 patch
+descriptors~\cite{dinov2} across locations, reducing reliance on pixel alignment.
+At four shots, the full bank averages 40,800 patch vectors (59.75 MiB) per
+category and inference takes 753 ms per image end to end on an NVIDIA A30
+(Table~\ref{tab:cuda}). Each reference adds eight rotated views, so bank storage
+and distance comparisons per query patch grow in proportion to the reference
+count.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\linewidth]{figures/pipeline.png}
+\caption{The shared normal-only pipeline. The Part 3 experiment changes only
+the reference memory. The 20 calibration images affect the demo threshold,
+not the bank or model. The RGB template branch uses the same reference files,
+rotations, resize, and crop.}
+\label{fig:pipeline}
+\end{figure}
+
+\paragraph{Problem definition.} For each product category we receive
+$K\in\{1,2,4,8\}$ defect-free reference images and no defect labels. For every
+test image the system must output an image-level anomaly score, an OK/NG
+decision from a threshold fixed on held-out normal images, and a pixel-level
+anomaly map. Image AUROC is the main metric.
+
+\Needspace{6\baselineskip}
+\paragraph{Contributions.}
+\begin{itemize}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\item An RGB template baseline that responds strongly to normal edges and
+textures. Correcting small shifts catches more large defects and raises more
+false alarms (Sec.~\ref{sec:analysis}).
+\item A reproduction of official AnomalyDINO for 1/2/4/8 shots and seeds
+0--2 on six VisA categories, with one shared reference manifest for all methods.
+\item Keeping one medoid patch per $2\times2$ block shrinks the normal memory
+to roughly a quarter. We study the accuracy cost with matched random sampling,
+a half-size medoid bank, and an error breakdown. \input{generated/coreset_contribution}
+\end{itemize}
+\input{generated/status_note}
+
+\section{Related Work}
+\paragraph{Industrial benchmarks.}
+MVTec AD~\cite{mvtec} pairs normal training images with pixel masks for defects
+in the test set. VisA~\cite{visa} also includes images with several objects in
+one scene. We use its official one-class split. MVTec AD 2~\cite{mvtec2} adds
+cases such as transparent or overlapping objects, changes in lighting, and
+small defects. We report misses by defect size to check whether small defects
+are harder to detect.
+
+\paragraph{Patch features.}
+PaDiM~\cite{padim} learns a distribution of normal features at each patch
+position. PatchCore~\cite{patchcore} keeps a subset of normal features and
+scores a new patch by its distance to the nearest one. PatchCore selects from
+the feature bank as a whole. Its emphasis on covering the feature space
+motivates our greedy comparison. Our medoid rule makes a separate choice
+inside each spatial block of each reference view.
+
+\paragraph{Synthetic defects.}
+DRAEM~\cite{draem} simulates defects and learns to segment them using the input
+image and its reconstruction. CutPaste~\cite{cutpaste} creates anomalies by
+moving pieces of an image and trains a feature extractor to recognize the
+changes. Our experiment keeps the feature extractor fixed and changes which
+normal patches it stores.
+
+\paragraph{Foundation models.}
+DINOv2~\cite{dinov2} learns visual features through self-supervision.
+AnomalyDINO~\cite{anomalydino} uses them to match patches against a few normal
+images, without fine-tuning on the target products. We use the official code
+and pretrained weights~\cite{officialcode,dinocode}, including AnomalyDINO's
+reference rotations and PCA-based query mask. AnomalyCLIP~\cite{anomalyclip}
+scores anomalies from learned normal and abnormal text prompts in a zero-shot
+setting. Segment Anything~\cite{sam} is a promptable segmentation model that
+could be used to supply a foreground mask.
+
+\paragraph{Efficiency.}
+EfficientAD~\cite{efficientad} uses a lightweight student--teacher model to
+screen images with low latency. In our setup, a smaller bank gives the
+nearest-neighbor search fewer patches to compare. DINOv2 still has to extract
+features for every query image.
+
+\section{RGB Template Baseline (Part 1)}
+For each query, we compare the resized image with all rotated reference
+templates. The closest template minimizes mean absolute RGB difference over
+the image. If $x$ is the query and $t_j$ a template, the selected template and
+its channel-averaged difference map are
+\begin{align}
+j^* &= \arg\min_j\;\frac{1}{3HW}\sum_{u,c}|x_{u,c}-t_{j,u,c}|,\\
+D(u) &= \frac{1}{3}\sum_c |x_{u,c}-t_{j^*,u,c}|.
+\end{align}
+RGB values are in $[0,1]$. We smooth $D$ with a Gaussian of standard deviation
+one at input resolution. We then apply one grayscale opening and one closing
+with a fixed $3\times3$ square kernel. The mean of the largest one percent of
+the resulting values is the image score. The comparison uses corresponding
+pixels, so even a slightly shifted product edge can produce a large difference.
+We keep the smoothing-only run to measure what the fixed morphology step adds.
+
+\section{AnomalyDINO and Memory Compression}
+\subsection{Frozen AnomalyDINO features (Part 2)}
+We resize the shorter side to 448 pixels using bicubic interpolation and
+normalize with ImageNet statistics. The official wrapper trims the bottom and
+right edges to multiples of 14, so the patch grid can be rectangular. DINOv2
+ViT-S/14 gives each patch a 384-dimensional descriptor from its final
+normalized transformer output. We use the pretrained weights throughout.
+
+For each reference photo, we store views at eight angles from $0$ to $315$
+degrees in $45$-degree steps using the official OpenCV rotation function.
+The shot count refers to the original photos. In AnomalyDINO's agnostic VisA
+setting, the bank keeps patches from the whole reference view and the
+PCA-based foreground mask selects which query patches to score.
+
+\subsection{Unchanged official scoring}
+Let $z_u$ be a query descriptor and $\mathcal M$ the normal reference memory.
+After L2 normalization, nearest-neighbor distance is
+\begin{equation}
+d(u)=\min_{m\in\mathcal M}\frac{\|\widehat z_u-\widehat m\|_2^2}{2}
+=\min_{m\in\mathcal M}\left(1-\widehat z_u^\top\widehat m\right).
+\end{equation}
+The image score averages the largest $\lfloor0.01P\rfloor$ patch scores.
+Here $P$ counts every query patch, and patches outside the foreground mask
+contribute zeros. If the top one percent contains fewer than one patch, we use
+the maximum score. We resize the patch grid to the original image dimensions
+with bilinear interpolation, then smooth it with a Gaussian of standard
+deviation four.
+
+For Part 2, we call AnomalyDINO's original detection function with the
+selected normal references and the complete test set.
+
+\subsection{Reference memory compression (Part 3)}
+Adjacent patches often cover the same normal surface. We divide the patch grid
+of each rotated reference into non-overlapping $2\times2$ blocks and keep one
+patch per block. For block $B$, let $\bar m_B$ be the mean of its L2-normalized
+descriptors. We keep the patch whose descriptor is closest to that mean,
+\begin{equation}
+m_B^*=\arg\min_{m\in B}\|\widehat m-\bar m_B\|_2^2.
+\end{equation}
+The selected patch is a medoid under squared Euclidean distance. Blocks along
+an odd grid edge also contribute one patch, so the bank retains about a quarter
+of its vectors. The detector uses the same query patches, mask, distance,
+image score, and map processing with the smaller bank.
+
+Deleting candidates can only keep or increase a query patch's nearest-neighbor
+distance, up to rounding. If the distance increases mainly for normal
+images, the image ranking can get worse.
+
+\begin{figure}[h]
+\centering\includegraphics[width=.97\linewidth]{figures/memory_selection.pdf}
+\caption{Selection on a synthetic view with four edge patches (dark blue).
+Dots show the patches retained by each rule at the same budget. Block medoids
+miss all four edge patches in this example, one random draw keeps one, and
+whole-view greedy keeps two.}
+\label{fig:memory-selection}
+\end{figure}
+
+A block can contain one patch on a normal product edge and three on a flat
+surface. Its medoid may keep the flat surface and drop the edge. Matched random
+sampling tests whether spatial grouping helps at the same budget
+(Fig.~\ref{fig:memory-selection}). A $1\times2$ block control tests whether
+keeping roughly half the bank recovers accuracy. We set these rules before
+scoring their test sets.
+\input{generated/coreset_method}
+In a later follow-up on the same split, we ran the same greedy rule
+inside $4\times4$ tiles at four shots. Each tile keeps as many patches as the
+original $2\times2$ blocks would keep, including at the grid edges. With the same
+overall budget, whole-view greedy can keep more patches in some regions and
+fewer in others.
+
+\section{Experimental Protocol}
+\subsection{Data and reference selection}
+The six VisA categories~\cite{visa} follow the official one-class split
+and preparation code~\cite{visacode}. All test images enter the evaluation
+with the official defect masks or an all-zero mask for normal images.
+Table~\ref{tab:data} gives the counts.
+
+\begin{table}[h]
+\centering\small
+\input{generated/data_table}
+\caption{Official one-class split counts for the evaluated categories.
+The 20 calibration images are a subset of each normal training set, not an
+additional source of reference images.}
+\label{tab:data}
+\end{table}
+
+The first 20 sorted normal training files in each category are set aside
+for calibration. For each shot count $K\in\{1,2,4,8\}$, seed 0 uses the first
+$K$ remaining files, seed 1 uses the next $K$, and seed 2 uses the next $K$
+after that. The saved list for each setting is shared by all methods.
+
+Each method scores the same 20 calibration images after building its bank
+from the selected references. The linearly interpolated 95th percentile of
+those scores is the threshold. A test image is marked NG when its score
+exceeds that value. With 20 scores, a few unusual images can move the cutoff.
+
+\subsection{Metrics and fair comparisons}
+Image AUROC uses the raw image scores within each category. Pixel AUROC uses
+the raw float32 maps after the official resize and smoothing step at native
+resolution. Pixels from normal images count as negatives. The pixel calculation
+counts pairs exactly, gives half credit to ties, and was checked against
+scikit-learn. For each seed, we average the six categories equally, then report
+the mean and population standard deviation over the three seeds.
+
+The DINO variants use the same cached features and PCA masks. The cache key
+includes image contents, weights, and resolution. The PCA seed is fixed per
+image. Normal training images supply the references, and the separate
+calibration images set the thresholds. Before evaluating the corresponding
+test runs, we set the compression ratios and the alignment settings
+(112-pixel short edge and 5\% shift limit). Test labels are used only to
+calculate metrics and review errors.
+
+\subsection{Cost measurement}\label{sec:cost}
+The DINOv2 feature extraction takes the same work for a small bank or a large
+one. We time the whole inspection, from reading the image to building the
+full-resolution map. This includes feature extraction, query masking, and CPU
+nearest-neighbor search with FAISS~\cite{faiss} for the DINO methods. The
+benchmarks use no feature cache. They exclude the first three warm-up
+forwards, model loading, bank construction, and calibration. The saved
+benchmark files record the hardware, CPU thread counts, and images timed.
+\input{generated/hardware_note}
+
+\begin{table}[h]
+\centering\footnotesize
+\input{generated/efficiency_table}
+\caption{Time per image, reference bank size, and sampled GPU memory on the Mac
+at four shots, seed zero. Bank size counts one copy. See Sec.~\ref{sec:cost}.}
+\label{tab:efficiency}
+\end{table}
+\input{generated/efficiency_note}
+\input{generated/cuda_note}
+\begin{table*}[t]
+\centering\small
+\input{generated/category_table}
+\caption{Per-category AUROC in percent. Each cell is image / pixel AUROC,
+averaged over seeds 0, 1, and 2.}
+\label{tab:category}
+\end{table*}
+
+\paragraph{Peak GPU memory.}
+For the A30 benchmark (Table~\ref{tab:cuda}), the short edge is 448 pixels and
+timing includes feature extraction. Both DINO banks reach a peak of 120.5 MiB
+of PyTorch CUDA tensor allocation. The reference vectors and the search index live
+on the CPU. The smaller bank uses less host storage (59.75 to 15.00 MiB)
+and the search has fewer vectors to compare. Mean time on the A30 node drops from 753.1 to
+265.7 ms per image ($2.8\times$). On the M1 Pro it drops from 165.2 to
+134.6 ms ($1.2\times$). Compare these measurements within each machine.
+The Mac memory peak is estimated from samples of unified memory. On the A30
+we read the peak directly from PyTorch's CUDA allocator.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering
+\includegraphics[width=.88\linewidth]{figures/shot_curves_column.png}
+\captionof{figure}{Top and middle: image and pixel AUROC for the three main
+methods. Bottom: change in image AUROC from the full bank for quarter-size
+banks, paired by category and seed. Points average the six categories and
+error bars show population standard deviations across the three seeds.}
+\label{fig:shot-curves}
+\end{minipage}
+\end{center}
+
+\newpage
+\section{Quantitative Results}
+\input{generated/results_note}
+Table~\ref{tab:category} gives per-category results and
+Table~\ref{tab:summary} the six-category means.
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering\scriptsize
+\input{generated/summary_table}
+\captionof{table}{Equal-weight six-category AUROC in percent, mean $\pm$ population SD
+across three seeds. I and P denote image and pixel metrics.}
+\label{tab:summary}
+\end{minipage}
+\end{center}
+
+\input{generated/interpretation}
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\centering\small
+\input{generated/ablation_table}
+\captionof{table}{Four-shot bank comparisons across six equally weighted
+categories and three seeds. Odd grid edges can raise retention slightly.}
+\label{tab:ablation}
+\end{minipage}
+\end{center}
+
+\section{Error Categories and Reference Coverage}
+\paragraph{Misses by defect size.}
+We group defects by the fraction of the image covered by their masks.
+Table~\ref{tab:errors} counts four-shot decisions across all six products.
+Each image contributes one decision per seed, so the totals count each
+image three times. Different size groups can contain different mixes of
+products. The analysis files give the outcomes by image and category.
+
+\begin{center}
+\small
+\input{generated/error_table}
+\captionof{table}{Missed defects / defective decisions by area bin. The last row is
+false alarms / normal decisions. The compressed banks retain roughly a quarter
+of the reference vectors.}
+\label{tab:errors}
+\end{center}
+\input{generated/error_note}
+
+\paragraph{Coverage of normal reference patches.}
+For every normal patch in the full four-shot bank, we measure the cosine
+distance to the nearest patch kept by each selection method. A retained patch
+can match itself at nearly zero distance. A large maximum means at least one
+original patch has no close match. We calculate the mean, 95th percentile,
+and maximum for each bank, then average across all 18 banks.
+
+\begin{center}
+\small
+\input{generated/coverage_table}
+\captionof{table}{Distances from full-bank patches to their nearest retained
+patches. Lower means better coverage. The last column averages 18 bank maxima.}
+\label{tab:coverage}
+\end{center}
+\begin{minipage}{\linewidth}
+\paragraph{Effect of the required morphology step.}
+\begin{center}
+\small
+\input{generated/morphology_table}
+\captionof{table}{RGB baseline before / after fixed grayscale morphology, using the
+same references, calibration exclusion, and full-test metrics. Values are
+six-category, three-seed mean AUROC in percent.}
+\label{tab:morphology}
+\end{center}
+The opening and closing settings were fixed from the roadmap without a parameter
+search. We report both versions under the same protocol.
+\end{minipage}
+
+\section{Qualitative Analysis}
+\begin{figure*}[t]
+\centering\includegraphics[width=\textwidth,height=5.35in,keepaspectratio]{figures/qualitative.png}
+\caption{Five four-shot examples at seed zero, selected after evaluation. The
+rows show a shared miss, an RGB miss, an RGB false alarm, a medoid miss, and
+a greedy false alarm. Each overlay gives the score, threshold, and decision.
+Warmer colors mark
+higher pixel scores. The scale is fixed within each family ($[0,0.7]$ for RGB
+and $[0,0.30]$ for all DINO banks). Insets show the same region across a row.
+Images and annotations from VisA~\cite{visa}, CC BY 4.0.}
+\label{fig:qualitative}
+\end{figure*}
+
+\paragraph{A shared miss and an RGB miss.}
+In Fig.~\ref{fig:qualitative} row~1, the marked candle defect covers about
+0.004\% of the image. Its signal may be diluted by normal wax in the same
+patch. All four methods mark it OK. On the capsule in row~2, RGB stays below
+threshold while the DINO banks highlight the marked region and flag the image.
+Bright responses elsewhere in the RGB map make the defect less distinct.
+
+\paragraph{Normal boundaries and two effects of compression.}
+On the normal chewing gum in row~3, RGB responds along the outline strongly
+enough to flag the image. All three DINO banks accept it. In row~4, medoids
+miss a small fryum defect even though their raw score is higher than the full
+bank's. The medoid threshold also rises, and the score falls short of it.
+The full and greedy banks detect this defect across all three seeds, while
+medoids miss it across all three. On the normal pipe fryum in row~5, greedy
+alone flags the image. The hot spot is on the surface of a normal piece.
+Medoids score that image even higher, but their threshold is higher too.
+
+\section{Discussion}
+\label{sec:analysis}
+\paragraph{Where the template baseline confuses normal variation with defects.}
+The RGB baseline reaches 58.47\% image AUROC at four shots and scores at or
+below chance (50\%) for candle, chewinggum, and pipe\_fryum at one shot.
+The RGB map can show a defect even when the image score falls below the
+threshold, as in Fig.~\ref{fig:qualitative} row~2. Normal edges and textures
+can also produce strong responses, so scores for good and defective products
+are hard to separate. Pooling the three four-shot seeds within each category gives
+an RGB gap of 0.09 to 0.65 normal-score standard deviations between defective
+and normal means. For AnomalyDINO the same gap is 3.6 to 10.6 standard
+deviations. At the normal-calibrated threshold, RGB raises few
+false alarms (33/1080) and misses 256 of 327 large-defect decisions
+(Table~\ref{tab:errors}). Low background scores in the examples may help
+explain the higher pixel AUROC (77.48\% overall and 96\% on pipe\_fryum).
+Morphology changes image AUROC by at most 0.3 points
+(Table~\ref{tab:morphology}).
+
+\paragraph{Translation alignment.}
+At four shots and all three seeds, we tested whether small shifts explain
+the RGB baseline's weak detection. OpenCV's ECC method~\cite{ecc} aligns
+the selected template to the query using grayscale images with a 112-pixel
+short edge. We keep the original template when the fit fails or the shift
+exceeds 5\% along either axis. Each variant uses the same 20 normal images to
+calibrate its own threshold.
+
+\Needspace{5\baselineskip}
+Mean image AUROC rises from 58.47\% to 60.05\% and pixel AUROC from 77.48\%
+to 78.01\%. Chewinggum gains 12.09 image-AUROC points, while three of the
+six categories lose ground. At the calibrated thresholds, large-defect
+misses fall from 256 to 238 out of 327 decisions, and false alarms rise from
+33 to 97 out of 1,080 normal decisions. Small-translation correction has
+mixed effects across products and leaves aggregate image detection weak.
+
+\input{generated/rgb_pooling}
+
+\paragraph{Small defects mix with the normal surface.}
+DINOv2 describes local texture and structure. A normal detail can move and
+still match a patch elsewhere in the bank. A crack or stain may look different
+from every stored normal patch, which lets the detector highlight a defect it
+has never trained on. At a 448-pixel short edge, one $14\times14$ patch covers
+roughly 0.065--0.092\% of the image. A much smaller defect, such as the candle
+mark in Fig.~\ref{fig:qualitative}, can be hard to distinguish from the surface
+around it. At four shots the full bank misses 24.8\% of decisions for defects
+below 0.1\% area, 6.9\% for defects between 0.1 and 1\%, and 1.5\% above 1\%.
+
+\paragraph{What compression buys and costs.}
+The quarter-size medoid bank improves mean image AUROC on pipe\_fryum at
+every shot count. At four shots, cashew shows the largest loss
+(Table~\ref{tab:category}). Medoids score below the full bank for all three
+seeds, lowering mean image AUROC from 93.31\% to 90.59\%. Greedy selection at the
+same budget reaches 93.15\% on cashew, 0.16 percentage points below the full
+bank. Across all six categories, the medoid bank lowers
+the normal false-alarm fraction from 14.3\% to 11.1\%. In exchange it misses
+more of the smallest defects (31.1\% versus 24.8\%). At the same size,
+random sampling leaves fewer large gaps in the feature space and scores
+better on image AUROC. Keeping a typical patch in every block may drop useful
+normal features. The distances do not tell us what those patches depict.
+\input{generated/coreset_discussion}
+
+
+\Needspace{6\baselineskip}
+\section{Conclusion}
+We built a normal-only inspection pipeline on six VisA categories, reproduced
+official AnomalyDINO under shared reference selections, and studied one
+memory-efficiency intervention. The RGB baseline responds strongly to some
+normal boundaries and reaches 58.47\% image AUROC at four shots.
+Frozen DINOv2 patch features
+reach 96.15\% image and 98.09\% pixel
+AUROC at four shots without task-specific training, but the smallest defects are still the most likely to be
+missed. Keeping one medoid per $2\times2$ block shrinks the
+bank to a quarter and makes inference $2.8\times$ faster on an A30, at a cost
+of 0.84 image-AUROC points at four shots.
+\input{generated/coreset_conclusion}
+
+\paragraph{Limitations.} We evaluate six categories and three prescribed
+reference selections. At four shots, the calibrated AnomalyDINO detector
+flags 14.3\% of normal test decisions. On pipe\_fryum it ranks images well
+(96.38\% image AUROC) yet flags 51 of 150 normal image--seed decisions (34\%).
+On cashew it flags 3 of 150 (2\%). Before deployment, we would check each threshold on a larger, more representative set of normal images. We use the
+fixed VisA split, so transfer to new cameras, lighting, and product types
+remains open.
+
+\paragraph{Future work.} \input{generated/coreset_followup}
+Use finer features to test whether higher spatial resolution helps with small
+defects. Controlled pose and lighting changes on training images could isolate
+the RGB baseline's sensitivity to normal variation.
+
+\Needspace{6\baselineskip}
+\paragraph{AI use.}
+We used ChatGPT~\cite{chatgpt} for method explanations, debugging,
+interpreting results, and summarizing prompts for the accompanying list.
+We used OpenAI Codex~\cite{codex} to help implement and debug parts of the
+code, format LaTeX tables, and revise and polish parts of the report and
+project documentation.
+
+\clearpage
+{\small\bibliographystyle{ieeenat_fullname}\bibliography{references}}
+\end{document}

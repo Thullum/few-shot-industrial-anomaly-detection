@@ -1,0 +1,79 @@
+{
+  "image_auroc": 0.4376,
+  "test_fpr_at_calibrated_threshold": 0.02,
+  "test_fnr_at_calibrated_threshold": 0.93,
+  "pixel_auroc": 0.5977750666825119,
+  "category": "chewinggum",
+  "shot": 4,
+  "seed": 0,
+  "method": "template",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 150,
+  "threshold": 0.8316639840602875,
+  "calibration_count": 20,
+  "bank_vector_bytes": 91521024,
+  "bank_vectors": null,
+  "full_bank_vectors": null,
+  "build_seconds_cached": 0.8915715409675613,
+  "official_function_executed": false,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": {
+    "mean_seconds": 0.14407811875280457,
+    "std_seconds": 0.03243902544740789,
+    "images": 20,
+    "warmup": 3,
+    "includes": "disk RGB decode, resize, frozen features (DINO only), PCA mask, CPU FAISS, full map",
+    "feature_cache": false,
+    "selection": "evenly spaced indices across the complete test order",
+    "measured_files": [
+      "chewinggum/test/good/006.JPG",
+      "chewinggum/test/good/093.JPG",
+      "chewinggum/test/good/213.JPG",
+      "chewinggum/test/good/284.JPG",
+      "chewinggum/test/good/367.JPG",
+      "chewinggum/test/good/402.JPG",
+      "chewinggum/test/good/486.JPG",
+      "chewinggum/test/bad/004.JPG",
+      "chewinggum/test/bad/012.JPG",
+      "chewinggum/test/bad/020.JPG",
+      "chewinggum/test/bad/028.JPG",
+      "chewinggum/test/bad/036.JPG",
+      "chewinggum/test/bad/044.JPG",
+      "chewinggum/test/bad/051.JPG",
+      "chewinggum/test/bad/059.JPG",
+      "chewinggum/test/bad/067.JPG",
+      "chewinggum/test/bad/075.JPG",
+      "chewinggum/test/bad/083.JPG",
+      "chewinggum/test/bad/091.JPG",
+      "chewinggum/test/bad/099.JPG"
+    ],
+    "peak_cuda_allocated_bytes": null,
+    "device": "mps",
+    "cpu_search_threads": 1,
+    "mps_memory": {
+      "sampled_peak_mps_tensor_bytes": 88226304,
+      "sampled_peak_mps_driver_bytes": 1456226304,
+      "sampling_interval_seconds": 0.005,
+      "samples": 44,
+      "interpretation": "sampled maximum over 5 forwards, lower bound on true peak; encoder resident in every method"
+    },
+    "measurement_session": "separate matched benchmark after main evaluation",
+    "method_version": "rgb-sigma1-open3-close3-v2"
+  },
+  "method_version": "rgb-sigma1-open3-close3-v2",
+  "morphology": {
+    "kernel": [
+      3,
+      3
+    ],
+    "operations": [
+      "open",
+      "close"
+    ],
+    "iterations": 1,
+    "selection": "fixed to address the brief; no test-metric tuning"
+  },
+  "map_reuse": "Original float32 pre-morphology maps; first query checked bit-for-bit against fresh inference"
+}

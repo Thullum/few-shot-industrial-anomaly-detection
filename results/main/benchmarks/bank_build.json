@@ -1,0 +1,609 @@
+{
+  "shot": 4,
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "torch": "2.6.0",
+  "cpu_threads": 1,
+  "includes": "reference decoding, rotations, cache reads, bank selection and FAISS indexing",
+  "excludes": "model loading, feature extraction, threshold calibration and query inference",
+  "summary_seconds": {
+    "official": 0.4929927703924477,
+    "medoid25": 0.561114541022107,
+    "coreset25": 0.7733589998679236
+  },
+  "records": [
+    {
+      "category": "candle",
+      "seed": 0,
+      "method": "official",
+      "seconds": [
+        0.45424333307892084,
+        0.4950571658555418,
+        0.43690795893780887
+      ],
+      "median_seconds": 0.45424333307892084
+    },
+    {
+      "category": "candle",
+      "seed": 0,
+      "method": "medoid25",
+      "seconds": [
+        0.5293888330925256,
+        0.5306312078610063,
+        0.5147530417889357
+      ],
+      "median_seconds": 0.5293888330925256
+    },
+    {
+      "category": "candle",
+      "seed": 0,
+      "method": "coreset25",
+      "seconds": [
+        0.7048587088938802,
+        0.7014907498378307,
+        0.7079723339993507
+      ],
+      "median_seconds": 0.7048587088938802
+    },
+    {
+      "category": "candle",
+      "seed": 1,
+      "method": "official",
+      "seconds": [
+        0.4473752500489354,
+        0.42654816596768796,
+        0.474977666977793
+      ],
+      "median_seconds": 0.4473752500489354
+    },
+    {
+      "category": "candle",
+      "seed": 1,
+      "method": "medoid25",
+      "seconds": [
+        0.5256658750586212,
+        0.5685144169256091,
+        0.5360429170541465
+      ],
+      "median_seconds": 0.5360429170541465
+    },
+    {
+      "category": "candle",
+      "seed": 1,
+      "method": "coreset25",
+      "seconds": [
+        0.7221602909266949,
+        0.6861672080121934,
+        0.6889387080445886
+      ],
+      "median_seconds": 0.6889387080445886
+    },
+    {
+      "category": "candle",
+      "seed": 2,
+      "method": "official",
+      "seconds": [
+        0.4808036251924932,
+        0.4301710419822484,
+        0.4454925840254873
+      ],
+      "median_seconds": 0.4454925840254873
+    },
+    {
+      "category": "candle",
+      "seed": 2,
+      "method": "medoid25",
+      "seconds": [
+        0.5418004582170397,
+        0.5248992498964071,
+        0.5151932500302792
+      ],
+      "median_seconds": 0.5248992498964071
+    },
+    {
+      "category": "candle",
+      "seed": 2,
+      "method": "coreset25",
+      "seconds": [
+        0.6909070839174092,
+        0.688924791989848,
+        0.6792604171205312
+      ],
+      "median_seconds": 0.688924791989848
+    },
+    {
+      "category": "capsules",
+      "seed": 0,
+      "method": "official",
+      "seconds": [
+        0.5466599999926984,
+        0.5938174580223858,
+        0.5605172498617321
+      ],
+      "median_seconds": 0.5605172498617321
+    },
+    {
+      "category": "capsules",
+      "seed": 0,
+      "method": "medoid25",
+      "seconds": [
+        0.6232135000173002,
+        0.5877911250572652,
+        0.6733317920006812
+      ],
+      "median_seconds": 0.6232135000173002
+    },
+    {
+      "category": "capsules",
+      "seed": 0,
+      "method": "coreset25",
+      "seconds": [
+        1.0393624170683324,
+        1.020639416994527,
+        1.0973406669218093
+      ],
+      "median_seconds": 1.0393624170683324
+    },
+    {
+      "category": "capsules",
+      "seed": 1,
+      "method": "official",
+      "seconds": [
+        0.553215374937281,
+        0.5088333329185843,
+        0.5133566248696297
+      ],
+      "median_seconds": 0.5133566248696297
+    },
+    {
+      "category": "capsules",
+      "seed": 1,
+      "method": "medoid25",
+      "seconds": [
+        0.6870107911527157,
+        0.68667395808734,
+        0.6187220418360084
+      ],
+      "median_seconds": 0.68667395808734
+    },
+    {
+      "category": "capsules",
+      "seed": 1,
+      "method": "coreset25",
+      "seconds": [
+        1.1570571248885244,
+        1.0827212089207023,
+        1.0462006670422852
+      ],
+      "median_seconds": 1.0827212089207023
+    },
+    {
+      "category": "capsules",
+      "seed": 2,
+      "method": "official",
+      "seconds": [
+        0.5040898330044001,
+        0.5209184589330107,
+        0.4965451250318438
+      ],
+      "median_seconds": 0.5040898330044001
+    },
+    {
+      "category": "capsules",
+      "seed": 2,
+      "method": "medoid25",
+      "seconds": [
+        0.6336043328046799,
+        0.5930916659999639,
+        0.6041037088725716
+      ],
+      "median_seconds": 0.6041037088725716
+    },
+    {
+      "category": "capsules",
+      "seed": 2,
+      "method": "coreset25",
+      "seconds": [
+        1.0416274170856923,
+        1.0252986249979585,
+        1.078074499964714
+      ],
+      "median_seconds": 1.0416274170856923
+    },
+    {
+      "category": "cashew",
+      "seed": 0,
+      "method": "official",
+      "seconds": [
+        0.4393744580447674,
+        0.45176562503911555,
+        0.43724737502634525
+      ],
+      "median_seconds": 0.4393744580447674
+    },
+    {
+      "category": "cashew",
+      "seed": 0,
+      "method": "medoid25",
+      "seconds": [
+        0.5322647918947041,
+        0.5083942499477416,
+        0.5609919589478523
+      ],
+      "median_seconds": 0.5322647918947041
+    },
+    {
+      "category": "cashew",
+      "seed": 0,
+      "method": "coreset25",
+      "seconds": [
+        0.7067009168677032,
+        0.6929199998266995,
+        0.6944792920257896
+      ],
+      "median_seconds": 0.6944792920257896
+    },
+    {
+      "category": "cashew",
+      "seed": 1,
+      "method": "official",
+      "seconds": [
+        0.4416885001119226,
+        0.48116270801983774,
+        0.4890866670757532
+      ],
+      "median_seconds": 0.48116270801983774
+    },
+    {
+      "category": "cashew",
+      "seed": 1,
+      "method": "medoid25",
+      "seconds": [
+        0.5244248751550913,
+        0.5617456659674644,
+        0.5691250839736313
+      ],
+      "median_seconds": 0.5617456659674644
+    },
+    {
+      "category": "cashew",
+      "seed": 1,
+      "method": "coreset25",
+      "seconds": [
+        0.7273668749257922,
+        0.7446262498851866,
+        0.7413892499171197
+      ],
+      "median_seconds": 0.7413892499171197
+    },
+    {
+      "category": "cashew",
+      "seed": 2,
+      "method": "official",
+      "seconds": [
+        0.5253703750204295,
+        0.5293095828965306,
+        0.47961245896294713
+      ],
+      "median_seconds": 0.5253703750204295
+    },
+    {
+      "category": "cashew",
+      "seed": 2,
+      "method": "medoid25",
+      "seconds": [
+        0.6148309581913054,
+        0.5663588750176132,
+        0.5261845409404486
+      ],
+      "median_seconds": 0.5663588750176132
+    },
+    {
+      "category": "cashew",
+      "seed": 2,
+      "method": "coreset25",
+      "seconds": [
+        0.7260238749440759,
+        0.7726311669684947,
+        0.7350292499177158
+      ],
+      "median_seconds": 0.7350292499177158
+    },
+    {
+      "category": "chewinggum",
+      "seed": 0,
+      "method": "official",
+      "seconds": [
+        0.478180208010599,
+        0.48068841686472297,
+        0.48400350008159876
+      ],
+      "median_seconds": 0.48068841686472297
+    },
+    {
+      "category": "chewinggum",
+      "seed": 0,
+      "method": "medoid25",
+      "seconds": [
+        0.54226079210639,
+        0.9592351249884814,
+        0.6022532919887453
+      ],
+      "median_seconds": 0.6022532919887453
+    },
+    {
+      "category": "chewinggum",
+      "seed": 0,
+      "method": "coreset25",
+      "seconds": [
+        0.8589614580851048,
+        0.8077545829582959,
+        0.8186559579335153
+      ],
+      "median_seconds": 0.8186559579335153
+    },
+    {
+      "category": "chewinggum",
+      "seed": 1,
+      "method": "official",
+      "seconds": [
+        0.4972227499820292,
+        0.4916437081992626,
+        0.49919250002130866
+      ],
+      "median_seconds": 0.4972227499820292
+    },
+    {
+      "category": "chewinggum",
+      "seed": 1,
+      "method": "medoid25",
+      "seconds": [
+        0.5555340410210192,
+        0.5816201251000166,
+        0.5482352920807898
+      ],
+      "median_seconds": 0.5555340410210192
+    },
+    {
+      "category": "chewinggum",
+      "seed": 1,
+      "method": "coreset25",
+      "seconds": [
+        0.7795789171941578,
+        0.7547002919018269,
+        0.8096922910772264
+      ],
+      "median_seconds": 0.7795789171941578
+    },
+    {
+      "category": "chewinggum",
+      "seed": 2,
+      "method": "official",
+      "seconds": [
+        0.48574012494646013,
+        0.5302887922152877,
+        0.470111666014418
+      ],
+      "median_seconds": 0.48574012494646013
+    },
+    {
+      "category": "chewinggum",
+      "seed": 2,
+      "method": "medoid25",
+      "seconds": [
+        0.5430920841172338,
+        0.5515622501261532,
+        0.58050433290191
+      ],
+      "median_seconds": 0.5515622501261532
+    },
+    {
+      "category": "chewinggum",
+      "seed": 2,
+      "method": "coreset25",
+      "seconds": [
+        0.7756351248826832,
+        0.7615865410771221,
+        0.8297473329585046
+      ],
+      "median_seconds": 0.7756351248826832
+    },
+    {
+      "category": "fryum",
+      "seed": 0,
+      "method": "official",
+      "seconds": [
+        0.5144513330888003,
+        0.5099089581053704,
+        0.5041141661349684
+      ],
+      "median_seconds": 0.5099089581053704
+    },
+    {
+      "category": "fryum",
+      "seed": 0,
+      "method": "medoid25",
+      "seconds": [
+        0.5919937919825315,
+        0.5895739998668432,
+        0.618321374990046
+      ],
+      "median_seconds": 0.5919937919825315
+    },
+    {
+      "category": "fryum",
+      "seed": 0,
+      "method": "coreset25",
+      "seconds": [
+        1.0510361669585109,
+        1.0423629579599947,
+        1.0681444162037224
+      ],
+      "median_seconds": 1.0510361669585109
+    },
+    {
+      "category": "fryum",
+      "seed": 1,
+      "method": "official",
+      "seconds": [
+        0.5041704170871526,
+        0.5443406659178436,
+        0.5225877498742193
+      ],
+      "median_seconds": 0.5225877498742193
+    },
+    {
+      "category": "fryum",
+      "seed": 1,
+      "method": "medoid25",
+      "seconds": [
+        0.6910692921373993,
+        0.6850687500555068,
+        0.6275199169758707
+      ],
+      "median_seconds": 0.6850687500555068
+    },
+    {
+      "category": "fryum",
+      "seed": 1,
+      "method": "coreset25",
+      "seconds": [
+        1.2409924168605357,
+        1.17126900004223,
+        1.0878392499871552
+      ],
+      "median_seconds": 1.17126900004223
+    },
+    {
+      "category": "fryum",
+      "seed": 2,
+      "method": "official",
+      "seconds": [
+        0.5681772909592837,
+        1.106211292091757,
+        0.4900257498957217
+      ],
+      "median_seconds": 0.5681772909592837
+    },
+    {
+      "category": "fryum",
+      "seed": 2,
+      "method": "medoid25",
+      "seconds": [
+        0.9209847080055624,
+        0.7034036659169942,
+        0.6364626248832792
+      ],
+      "median_seconds": 0.7034036659169942
+    },
+    {
+      "category": "fryum",
+      "seed": 2,
+      "method": "coreset25",
+      "seconds": [
+        1.4044498328585178,
+        1.0616810000501573,
+        1.0546195420902222
+      ],
+      "median_seconds": 1.0616810000501573
+    },
+    {
+      "category": "pipe_fryum",
+      "seed": 0,
+      "method": "official",
+      "seconds": [
+        0.44572166609577835,
+        0.4872433750424534,
+        0.4590650419704616
+      ],
+      "median_seconds": 0.4590650419704616
+    },
+    {
+      "category": "pipe_fryum",
+      "seed": 0,
+      "method": "medoid25",
+      "seconds": [
+        0.5365852499380708,
+        0.5458832080475986,
+        0.5282785419840366
+      ],
+      "median_seconds": 0.5365852499380708
+    },
+    {
+      "category": "pipe_fryum",
+      "seed": 0,
+      "method": "coreset25",
+      "seconds": [
+        0.7710452501196414,
+        0.7315232078544796,
+        0.738666582852602
+      ],
+      "median_seconds": 0.738666582852602
+    },
+    {
+      "category": "pipe_fryum",
+      "seed": 1,
+      "method": "official",
+      "seconds": [
+        0.46488112513907254,
+        0.5347449169494212,
+        0.564248041016981
+      ],
+      "median_seconds": 0.5347449169494212
+    },
+    {
+      "category": "pipe_fryum",
+      "seed": 1,
+      "method": "medoid25",
+      "seconds": [
+        0.549208041979,
+        0.5604834160767496,
+        0.5835156668908894
+      ],
+      "median_seconds": 0.5604834160767496
+    },
+    {
+      "category": "pipe_fryum",
+      "seed": 1,
+      "method": "coreset25",
+      "seconds": [
+        0.771082874853164,
+        0.7639889579731971,
+        0.880773541983217
+      ],
+      "median_seconds": 0.771082874853164
+    },
+    {
+      "category": "pipe_fryum",
+      "seed": 2,
+      "method": "official",
+      "seconds": [
+        0.49181716702878475,
+        0.4887627908028662,
+        0.4755706249270588
+      ],
+      "median_seconds": 0.4887627908028662
+    },
+    {
+      "category": "pipe_fryum",
+      "seed": 2,
+      "method": "medoid25",
+      "seconds": [
+        0.5536321660038084,
+        0.5188270409125835,
+        0.5332370412070304
+      ],
+      "median_seconds": 0.5332370412070304
+    },
+    {
+      "category": "pipe_fryum",
+      "seed": 2,
+      "method": "coreset25",
+      "seconds": [
+        0.7589698329102248,
+        0.7420255828183144,
+        0.7686793331522495
+      ],
+      "median_seconds": 0.7589698329102248
+    }
+  ]
+}

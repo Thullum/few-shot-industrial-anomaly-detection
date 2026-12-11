@@ -1,0 +1,239 @@
+{
+  "required_runs": 216,
+  "finished_runs_with_pixel_metrics": 216,
+  "complete": true,
+  "missing": [],
+  "std_convention": "population, ddof=0",
+  "summary": [
+    {
+      "method": "coreset25",
+      "shot": 1,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9460259259259258,
+      "image_auroc_std": 0.007732532862644618,
+      "pixel_auroc_mean": 0.9764204388390327,
+      "pixel_auroc_std": 0.0004360032925102601
+    },
+    {
+      "method": "coreset25",
+      "shot": 2,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9538722222222221,
+      "image_auroc_std": 0.004741587742622405,
+      "pixel_auroc_mean": 0.9780682115157391,
+      "pixel_auroc_std": 0.0007007927169567673
+    },
+    {
+      "method": "coreset25",
+      "shot": 4,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9612703703703703,
+      "image_auroc_std": 0.004595265799065449,
+      "pixel_auroc_mean": 0.9801138186986185,
+      "pixel_auroc_std": 0.0004747332868815755
+    },
+    {
+      "method": "coreset25",
+      "shot": 8,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9666666666666667,
+      "image_auroc_std": 0.006401952827067719,
+      "pixel_auroc_mean": 0.981409990163459,
+      "pixel_auroc_std": 0.0003015960684969296
+    },
+    {
+      "method": "medoid25",
+      "shot": 1,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9431611111111112,
+      "image_auroc_std": 0.0050553561214224906,
+      "pixel_auroc_mean": 0.9733457230067976,
+      "pixel_auroc_std": 0.0003840713076759436
+    },
+    {
+      "method": "medoid25",
+      "shot": 2,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9481685185185186,
+      "image_auroc_std": 0.0014660936965363272,
+      "pixel_auroc_mean": 0.9758840901232989,
+      "pixel_auroc_std": 0.0004238388467598914
+    },
+    {
+      "method": "medoid25",
+      "shot": 4,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9530851851851851,
+      "image_auroc_std": 0.0031266224868990796,
+      "pixel_auroc_mean": 0.9780483715371258,
+      "pixel_auroc_std": 0.0003148421626807135
+    },
+    {
+      "method": "medoid25",
+      "shot": 8,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9569907407407409,
+      "image_auroc_std": 0.005495651729200913,
+      "pixel_auroc_mean": 0.979686771177564,
+      "pixel_auroc_std": 0.00031064750675319523
+    },
+    {
+      "method": "medoid50",
+      "shot": 4,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9602333333333334,
+      "image_auroc_std": 0.002542591918210968,
+      "pixel_auroc_mean": 0.980004090118035,
+      "pixel_auroc_std": 0.00017823441334600943
+    },
+    {
+      "method": "official",
+      "shot": 1,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9460796296296295,
+      "image_auroc_std": 0.008392025821795903,
+      "pixel_auroc_mean": 0.9776257048970515,
+      "pixel_auroc_std": 0.0006052705447829493
+    },
+    {
+      "method": "official",
+      "shot": 2,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9532537037037035,
+      "image_auroc_std": 0.004642674953841114,
+      "pixel_auroc_mean": 0.9792475098526436,
+      "pixel_auroc_std": 0.0006562320346647011
+    },
+    {
+      "method": "official",
+      "shot": 4,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9615185185185186,
+      "image_auroc_std": 0.004010639998324293,
+      "pixel_auroc_mean": 0.9809325021960755,
+      "pixel_auroc_std": 0.0002612364635137338
+    },
+    {
+      "method": "official",
+      "shot": 8,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9661574074074074,
+      "image_auroc_std": 0.005699110704819486,
+      "pixel_auroc_mean": 0.9820789980317377,
+      "pixel_auroc_std": 0.00019549028363192238
+    },
+    {
+      "method": "random25",
+      "shot": 4,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.9609388888888888,
+      "image_auroc_std": 0.003160933731923703,
+      "pixel_auroc_mean": 0.9786114788859144,
+      "pixel_auroc_std": 9.637674410334585e-05
+    },
+    {
+      "method": "template",
+      "shot": 1,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.5285777777777777,
+      "image_auroc_std": 0.00610056160134883,
+      "pixel_auroc_mean": 0.7681352709008765,
+      "pixel_auroc_std": 0.008600871115326978
+    },
+    {
+      "method": "template",
+      "shot": 2,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.5636870370370372,
+      "image_auroc_std": 0.03637803466428149,
+      "pixel_auroc_mean": 0.7744419557050218,
+      "pixel_auroc_std": 0.006132896597991407
+    },
+    {
+      "method": "template",
+      "shot": 4,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.5846944444444445,
+      "image_auroc_std": 0.03089693773364722,
+      "pixel_auroc_mean": 0.7747583813738054,
+      "pixel_auroc_std": 0.004078783837661664
+    },
+    {
+      "method": "template",
+      "shot": 8,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.6099685185185185,
+      "image_auroc_std": 0.007808858973220677,
+      "pixel_auroc_mean": 0.7758582663522273,
+      "pixel_auroc_std": 0.002736082660025622
+    },
+    {
+      "method": "template_raw",
+      "shot": 1,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.5307796296296297,
+      "image_auroc_std": 0.005861716369193125,
+      "pixel_auroc_mean": 0.7636393536728313,
+      "pixel_auroc_std": 0.008599125693493572
+    },
+    {
+      "method": "template_raw",
+      "shot": 2,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.5667092592592593,
+      "image_auroc_std": 0.03596142089610675,
+      "pixel_auroc_mean": 0.7697740683472424,
+      "pixel_auroc_std": 0.0060761467128529955
+    },
+    {
+      "method": "template_raw",
+      "shot": 4,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.5850851851851853,
+      "image_auroc_std": 0.02830129427937033,
+      "pixel_auroc_mean": 0.7701234665365241,
+      "pixel_auroc_std": 0.004103043711673783
+    },
+    {
+      "method": "template_raw",
+      "shot": 8,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.6099944444444444,
+      "image_auroc_std": 0.008348151023694012,
+      "pixel_auroc_mean": 0.7712694422337464,
+      "pixel_auroc_std": 0.002740144219149992
+    },
+    {
+      "method": "tile25",
+      "shot": 4,
+      "runs": 18,
+      "complete": true,
+      "image_auroc_mean": 0.958411111111111,
+      "image_auroc_std": 0.0035088336495546443,
+      "pixel_auroc_mean": 0.9787863092285741,
+      "pixel_auroc_std": 0.0003227166590530862
+    }
+  ]
+}

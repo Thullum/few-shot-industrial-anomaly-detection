@@ -1,0 +1,20 @@
+{
+  "AnomalyDINO": {
+    "url": "https://github.com/dammsi/AnomalyDINO.git",
+    "commit": "dd35b0f1f6ff6146d196fe4efd3457a58ebcb1e0"
+  },
+  "dinov2": {
+    "url": "https://github.com/facebookresearch/dinov2.git",
+    "commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8"
+  },
+  "spot-diff": {
+    "url": "https://github.com/amazon-science/spot-diff.git",
+    "commit": "2a692ab575001cbde74d402d897a7286086c6199"
+  },
+  "cvpr-author-kit": {
+    "url": "https://github.com/cvpr-org/author-kit.git",
+    "commit": "a2369342011145be8c85e5ad21a9b61f9fa53473",
+    "style_tag": "CVPR2027-v1",
+    "style_commit": "a2369342011145be8c85e5ad21a9b61f9fa53473"
+  }
+}

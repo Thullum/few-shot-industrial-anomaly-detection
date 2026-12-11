@@ -1,0 +1,37 @@
+{
+  "image_auroc": 0.7313999999999999,
+  "test_fpr_at_calibrated_threshold": 0.0,
+  "test_fnr_at_calibrated_threshold": 0.92,
+  "pixel_auroc": 0.8000542158175847,
+  "category": "candle",
+  "shot": 2,
+  "seed": 2,
+  "method": "template",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 200,
+  "threshold": 0.7167568236589432,
+  "calibration_count": 20,
+  "bank_vector_bytes": 42147840,
+  "bank_vectors": null,
+  "full_bank_vectors": null,
+  "build_seconds_cached": 0.4276600000448525,
+  "official_function_executed": false,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": null,
+  "method_version": "rgb-sigma1-open3-close3-v2",
+  "morphology": {
+    "kernel": [
+      3,
+      3
+    ],
+    "operations": [
+      "open",
+      "close"
+    ],
+    "iterations": 1,
+    "selection": "fixed to address the brief; no test-metric tuning"
+  },
+  "map_reuse": "Original float32 pre-morphology maps; first query checked bit-for-bit against fresh inference"
+}

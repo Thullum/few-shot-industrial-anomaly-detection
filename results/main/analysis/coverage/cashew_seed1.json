@@ -1,0 +1,58 @@
+[
+  {
+    "category": "cashew",
+    "shot": 4,
+    "seed": 1,
+    "method": "medoid25",
+    "full_vectors": 34816,
+    "retained_vectors": 8704,
+    "retention": 0.25,
+    "mean_distance": 0.04016923904418945,
+    "p95_distance": 0.0969313383102417,
+    "max_distance": 0.32284706830978394,
+    "vectors": 34816,
+    "analysis_seconds": 1.0225181249552406
+  },
+  {
+    "category": "cashew",
+    "shot": 4,
+    "seed": 1,
+    "method": "random25",
+    "full_vectors": 34816,
+    "retained_vectors": 8704,
+    "retention": 0.25,
+    "mean_distance": 0.03887166455388069,
+    "p95_distance": 0.08912421762943268,
+    "max_distance": 0.29188382625579834,
+    "vectors": 34816,
+    "analysis_seconds": 0.92069979198277
+  },
+  {
+    "category": "cashew",
+    "shot": 4,
+    "seed": 1,
+    "method": "medoid50",
+    "full_vectors": 34816,
+    "retained_vectors": 17408,
+    "retention": 0.5,
+    "mean_distance": 0.02148713544011116,
+    "p95_distance": 0.06848442554473877,
+    "max_distance": 0.2327650785446167,
+    "vectors": 34816,
+    "analysis_seconds": 1.5601145419641398
+  },
+  {
+    "category": "cashew",
+    "shot": 4,
+    "seed": 1,
+    "method": "coreset25",
+    "full_vectors": 34816,
+    "retained_vectors": 8704,
+    "retention": 0.25,
+    "mean_distance": 0.037882957607507706,
+    "p95_distance": 0.07480689883232117,
+    "max_distance": 0.10021638870239258,
+    "vectors": 34816,
+    "analysis_seconds": 1.09423791593872
+  }
+]

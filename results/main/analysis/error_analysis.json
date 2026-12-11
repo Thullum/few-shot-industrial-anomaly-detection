@@ -1,0 +1,15 @@
+{
+  "complete": true,
+  "rows": 66240,
+  "bins_percent": [
+    0,
+    0.1,
+    1,
+    100
+  ],
+  "scope": "all completed runs; report table uses four shots and three seeds",
+  "denominators": "image-seed decisions; each image repeats across seeds, not independent observations",
+  "aggregation": "pooled descriptive counts, not category-macro AUROC or a confidence interval",
+  "selection": "exploratory error analysis only; bins and labels never tune the method",
+  "causality": "No pose, lighting, or background cause inferred from category name"
+}

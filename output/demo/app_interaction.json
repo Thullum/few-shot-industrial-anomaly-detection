@@ -1,0 +1,29 @@
+{
+  "type": "Screen recording of the local app by the team, real-time processing, no cuts",
+  "assistance": "Recorded by the team with macOS screen recording; end trimmed and re-encoded.",
+  "video_size": [
+    1920,
+    1206
+  ],
+  "duration_seconds": 31.56,
+  "method": "medoid25",
+  "shot": 1,
+  "seed": 0,
+  "cases": [
+    {
+      "input": "candle/test/bad/068.JPG",
+      "truth": "defective",
+      "score": 0.6356892206452109,
+      "threshold": 0.36254489367658443,
+      "decision": "NG"
+    },
+    {
+      "input": "candle/test/good/0172.JPG",
+      "truth": "normal",
+      "score": 0.20858269929885864,
+      "threshold": 0.36254489367658443,
+      "decision": "OK"
+    }
+  ],
+  "audio": "none"
+}

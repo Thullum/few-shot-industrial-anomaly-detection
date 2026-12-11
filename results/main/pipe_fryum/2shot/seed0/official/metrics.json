@@ -1,0 +1,33 @@
+{
+  "image_auroc": 0.9074,
+  "test_fpr_at_calibrated_threshold": 0.46,
+  "test_fnr_at_calibrated_threshold": 0.05,
+  "pixel_auroc": 0.9909374579900297,
+  "category": "pipe_fryum",
+  "shot": 2,
+  "seed": 0,
+  "method": "official",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 150,
+  "threshold": 0.20927683575586845,
+  "calibration_count": 20,
+  "bank_vector_bytes": 28311552,
+  "bank_vectors": 18432,
+  "full_bank_vectors": 18432,
+  "build_seconds_cached": 0.2771324579953216,
+  "official_function_executed": true,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": {
+    "mean_seconds": 0.12361718320753426,
+    "std_seconds": 0.0017727441487724218,
+    "images": 5,
+    "warmup": 3,
+    "includes": "disk RGB decode, resize, frozen features (DINO only), PCA mask, CPU FAISS, full map",
+    "feature_cache": false,
+    "peak_cuda_allocated_bytes": null,
+    "device": "mps",
+    "cpu_search_threads": 1
+  }
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "category": "candle",
+    "shot": 4,
+    "seed": 0,
+    "method": "medoid25",
+    "full_vectors": 35840,
+    "retained_vectors": 9216,
+    "retention": 0.2571428571428571,
+    "mean_distance": 0.03691815584897995,
+    "p95_distance": 0.09722401499748225,
+    "max_distance": 0.33083873987197876,
+    "vectors": 35840,
+    "analysis_seconds": 1.102291083021555
+  },
+  {
+    "category": "candle",
+    "shot": 4,
+    "seed": 0,
+    "method": "random25",
+    "full_vectors": 35840,
+    "retained_vectors": 9216,
+    "retention": 0.2571428571428571,
+    "mean_distance": 0.03476222604513168,
+    "p95_distance": 0.08987552821636197,
+    "max_distance": 0.227230966091156,
+    "vectors": 35840,
+    "analysis_seconds": 0.9588517919764854
+  },
+  {
+    "category": "candle",
+    "shot": 4,
+    "seed": 0,
+    "method": "medoid50",
+    "full_vectors": 35840,
+    "retained_vectors": 18432,
+    "retention": 0.5142857142857142,
+    "mean_distance": 0.018591372296214104,
+    "p95_distance": 0.06771263182163237,
+    "max_distance": 0.2176075577735901,
+    "vectors": 35840,
+    "analysis_seconds": 1.6501949590165168
+  },
+  {
+    "category": "candle",
+    "shot": 4,
+    "seed": 0,
+    "method": "coreset25",
+    "full_vectors": 35840,
+    "retained_vectors": 9216,
+    "retention": 0.2571428571428571,
+    "mean_distance": 0.03411893546581268,
+    "p95_distance": 0.07418508529663084,
+    "max_distance": 0.11103147268295288,
+    "vectors": 35840,
+    "analysis_seconds": 1.2038386249914765
+  }
+]

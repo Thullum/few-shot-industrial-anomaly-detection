@@ -1,0 +1,58 @@
+[
+  {
+    "category": "chewinggum",
+    "shot": 4,
+    "seed": 2,
+    "method": "medoid25",
+    "full_vectors": 38912,
+    "retained_vectors": 9728,
+    "retention": 0.25,
+    "mean_distance": 0.040273942053318024,
+    "p95_distance": 0.09916586279869051,
+    "max_distance": 0.3898239731788635,
+    "vectors": 38912,
+    "analysis_seconds": 1.0801225419854745
+  },
+  {
+    "category": "chewinggum",
+    "shot": 4,
+    "seed": 2,
+    "method": "random25",
+    "full_vectors": 38912,
+    "retained_vectors": 9728,
+    "retention": 0.25,
+    "mean_distance": 0.039628248661756516,
+    "p95_distance": 0.0930852860212326,
+    "max_distance": 0.2762058973312378,
+    "vectors": 38912,
+    "analysis_seconds": 1.0169892080011778
+  },
+  {
+    "category": "chewinggum",
+    "shot": 4,
+    "seed": 2,
+    "method": "medoid50",
+    "full_vectors": 38912,
+    "retained_vectors": 19456,
+    "retention": 0.5,
+    "mean_distance": 0.021167701110243797,
+    "p95_distance": 0.07070868015289304,
+    "max_distance": 0.2485063076019287,
+    "vectors": 38912,
+    "analysis_seconds": 1.703313000034541
+  },
+  {
+    "category": "chewinggum",
+    "shot": 4,
+    "seed": 2,
+    "method": "coreset25",
+    "full_vectors": 38912,
+    "retained_vectors": 9728,
+    "retention": 0.25,
+    "mean_distance": 0.03795454278588295,
+    "p95_distance": 0.07596249580383299,
+    "max_distance": 0.09435683488845825,
+    "vectors": 38912,
+    "analysis_seconds": 1.3247182499617338
+  }
+]

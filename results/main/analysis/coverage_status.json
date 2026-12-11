@@ -1,0 +1,8 @@
+{
+  "complete": true,
+  "comparisons": 72,
+  "metric": "nearest retained reference cosine distance for every original reference descriptor",
+  "includes_retained_vectors": true,
+  "aggregation": "mean, p95 and maximum per bank; category and seed means in report",
+  "limitations": "reference-bank geometric coverage does not establish defect sensitivity or semantic rarity"
+}

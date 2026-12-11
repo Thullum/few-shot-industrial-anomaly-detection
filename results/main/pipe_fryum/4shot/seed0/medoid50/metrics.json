@@ -1,0 +1,23 @@
+{
+  "image_auroc": 0.9486000000000001,
+  "test_fpr_at_calibrated_threshold": 0.2,
+  "test_fnr_at_calibrated_threshold": 0.07,
+  "pixel_auroc": 0.9916315676097748,
+  "category": "pipe_fryum",
+  "shot": 4,
+  "seed": 0,
+  "method": "medoid50",
+  "manifest_sha256": "7070b0bbd4053763dcc2cf132585625f1607494d50c03561f9177f92cba0f1df",
+  "device": "mps",
+  "resolution": 448,
+  "test_count": 150,
+  "threshold": 0.2161816672845321,
+  "calibration_count": 20,
+  "bank_vector_bytes": 28311552,
+  "bank_vectors": 18432,
+  "full_bank_vectors": 36864,
+  "build_seconds_cached": 0.6922785000060685,
+  "official_function_executed": false,
+  "pixel_protocol": "all native-resolution test pixels, float32 maps, exact ranking",
+  "benchmark": null
+}
